@@ -140,8 +140,8 @@
     },
     {
       "atomType": "Assembly",
-      "x": 0.7573,
-      "y": 0.7351,
+      "x": 0.8089,
+      "y": 0.7679,
       "uniqueID": "id-1567",
       "ioValues": [
         {
@@ -164,18 +164,19 @@
     },
     {
       "atomType": "Text",
-      "x": 0.5602,
-      "y": 0.4137,
+      "x": 0.4821,
+      "y": 0.2351,
       "uniqueID": "id-1574",
       "ioValues": [
         {
           "name": "Font Size",
-          "ioValue": 10
+          "ioValue": 2,
+          "currentEquation": "2"
         },
         {
           "name": "Text",
-          "ioValue": "Lorem Ipsum",
-          "currentEquation": "Lorem Ipsum"
+          "ioValue": "< Elevator",
+          "currentEquation": "< Elevator"
         },
         {
           "name": "Font Family",
@@ -187,165 +188,109 @@
       "selectedFontIndex": 1
     },
     {
-      "atomType": "GitHubMolecule",
-      "x": 0.4147,
-      "y": 0.3452,
-      "uniqueID": "id-1586",
-      "name": "loadFont",
+      "atomType": "Extrude",
+      "x": 0.5562,
+      "y": 0.3214,
+      "uniqueID": "id-1605",
       "ioValues": [
         {
-          "name": "text",
-          "ioValue": "\"umymm\""
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
         },
         {
-          "name": "TTF",
-          "ioValue": "\"http://fonts.gstatic.com/s/inder/v5/C38TwecLTfKxIHDc_Adcrw.ttf\""
-        },
-        {
-          "name": "text size",
-          "ioValue": 3
+          "name": "height",
+          "ioValue": 0.125,
+          "currentEquation": "1/8"
         }
-      ],
-      "topLevel": false,
-      "allAtoms": [
+      ]
+    },
+    {
+      "atomType": "Assembly",
+      "x": 0.705,
+      "y": 0.3631,
+      "uniqueID": "id-1609",
+      "ioValues": [
         {
-          "atomType": "Output",
-          "x": 0.98,
-          "y": 0.5,
-          "uniqueID": "id-1580",
-          "ioValues": [
-            {
-              "name": "number or geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            }
-          ]
+          "name": "makeDisjoint",
+          "ioValue": true
         },
         {
-          "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.1538,
-          "uniqueID": "id-1581",
-          "name": "text",
-          "type": "string",
-          "options": []
+          "name": "Shape 1",
+          "ioValue": "__GEOMETRY_INPUT__"
         },
         {
-          "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.2462,
-          "uniqueID": "id-1582",
-          "name": "TTF",
-          "type": "string",
-          "options": []
-        },
-        {
-          "atomType": "Input",
-          "x": 0.0254,
-          "y": 0.3385,
-          "uniqueID": "id-1583",
-          "name": "text size",
-          "type": "number",
-          "options": []
-        },
-        {
-          "atomType": "Code",
-          "x": 0.359,
-          "y": 0.2294,
-          "uniqueID": "id-1584",
-          "ioValues": [
-            {
-              "name": "TTF",
-              "ioValue": 10
-            },
-            {
-              "name": "text",
-              "ioValue": 10
-            },
-            {
-              "name": "size",
-              "ioValue": 10
-            }
-          ],
-          "interpreterVersion": 0,
-          "code": "//Inputs:[TTF, text, size]; \n\n await replicad.loadFont(\"https://fonts.gstatic.com/s/roboto/v15/W5F8_SL0XFawnjxHGsZjJA.ttf\")\n  \n      console.log(\"font loaded in code\")\n\n   \n      let shape1 = replicad.drawText(\"mom\")\n\n      let shape2 = replicad.drawText(\"mommy\", {fontSize: size, font: \"ROBOTO\"})\n\n      const newPlane = new Plane().pivot(0, 'Y');\n      console.log(shape2)\n\n     return { geometry: [shape2.sketchOnPlane(newPlane).extrude(7)], tags: [],\n        color: '#A3CE5B',\n        plane: newPlane}\n\n"
-        },
-        {
-          "atomType": "Code",
-          "x": 0.5096,
-          "y": 0.5076,
-          "uniqueID": "id-1585",
-          "ioValues": [
-            {
-              "name": "TTF",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "text",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "size",
-              "ioValue": 3
-            }
-          ],
-          "interpreterVersion": 0,
-          "code": "//Inputs:[TTF, text, size]; \n\n await replicad.loadFont(TTF)\n  \n      console.log(\"font loaded in code\")\n      let textString = text.toString()\n\n      let shape2 = replicad.drawText(textString, {fontSize: size, font: \"ROBOTO\"})\n\n      const newPlane = new Plane().pivot(0, 'Y');\n      console.log(shape2)\n\n     return { geometry: [shape2.sketchOnPlane(newPlane).extrude(3)], tags: [],\n        color: '#A3CE5B',\n        plane: newPlane}\n\n"
+          "name": "Shape2",
+          "ioValue": "__GEOMETRY_INPUT__"
         }
-      ],
-      "allConnectors": [
+      ]
+    },
+    {
+      "atomType": "Rotate",
+      "x": 0.6323,
+      "y": 0.4881,
+      "uniqueID": "id-1616",
+      "ioValues": [
         {
-          "ap2Name": "text",
-          "ap1ID": "id-1581",
-          "ap2ID": "id-1585"
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
         },
         {
-          "ap2Name": "TTF",
-          "ap1ID": "id-1582",
-          "ap2ID": "id-1585"
+          "name": "x-axis degrees",
+          "ioValue": 90,
+          "currentEquation": "90"
         },
         {
-          "ap2Name": "size",
-          "ap1ID": "id-1583",
-          "ap2ID": "id-1585"
+          "name": "y-axis degrees",
+          "ioValue": 0
         },
         {
-          "ap2Name": "number or geometry",
-          "ap1ID": "id-1585",
-          "ap2ID": "id-1580"
+          "name": "z-axis degrees",
+          "ioValue": 0
         }
-      ],
-      "parentRepo": {
-        "contentURL": "https://raw.githubusercontent.com/alzatin/loadFont/master/project.abundance?sanitize=true",
-        "dateCreated": "2025-03-05T17:46:52Z",
-        "dateModified": "2025-03-05T19:42:08Z",
-        "description": "use a ttf string to load a new font and drawText",
-        "forks": 0,
-        "githubMoleculesUsed": [],
-        "html_url": "https://github.com/alzatin/loadFont",
-        "lastFoundGit": "2026-12-03T18:23:38.984Z",
-        "likes": 0,
-        "owner": "alzatin",
-        "pngURL": "https://raw.githubusercontent.com/alzatin/loadFont/master/project.png?sanitize=true",
-        "privateRepo": false,
-        "pullRequests": [],
-        "ranking": 1,
-        "readme": "https://raw.githubusercontent.com/alzatin/loadFont/master/README.md?sanitize=true",
-        "searchField": "loadfont alzatin use a ttf string to load a new font and drawtext abundance-tool",
-        "svgURL": "https://raw.githubusercontent.com/alzatin/loadFont/master/project.svg?sanitize=true",
-        "topMoleculeID": "",
-        "topics": [
-          "abundance-tool"
-        ],
-        "userRanking": 0,
-        "userSetAsThumbnail": false,
-        "yyyy": 2025,
-        "repoName": "loadFont",
-        "isLocal": false
-      },
-      "unitsKey": "Inches",
-      "fileTypeVersion": 1,
-      "scaleToProjectUnits": true,
-      "lastReloadedFromGithubAt": 1796333587733
+      ]
+    },
+    {
+      "atomType": "Move",
+      "x": 0.7844,
+      "y": 0.3393,
+      "uniqueID": "id-1622",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "xDist",
+          "ioValue": -4,
+          "currentEquation": "-4"
+        },
+        {
+          "name": "yDist",
+          "ioValue": -0.2,
+          "currentEquation": "-.2"
+        },
+        {
+          "name": "zDist",
+          "ioValue": 56,
+          "currentEquation": "56"
+        }
+      ]
+    },
+    {
+      "atomType": "Difference",
+      "x": 0.879,
+      "y": 0.5238,
+      "uniqueID": "id-1628",
+      "ioValues": [
+        {
+          "name": "retain",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "remove",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ]
     }
   ],
   "allConnectors": [
@@ -375,7 +320,7 @@
       "ap2ID": "id-1561"
     },
     {
-      "ap2Name": "Shape 1",
+      "ap2Name": "Shape3",
       "ap1ID": "id-1561",
       "ap2ID": "id-1567"
     },
@@ -383,6 +328,36 @@
       "ap2Name": "number or geometry",
       "ap1ID": "id-1567",
       "ap2ID": "id-1535"
+    },
+    {
+      "ap2Name": "retain",
+      "ap1ID": "id-1567",
+      "ap2ID": "id-1628"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-1574",
+      "ap2ID": "id-1605"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-1605",
+      "ap2ID": "id-1616"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-1609",
+      "ap2ID": "id-1622"
+    },
+    {
+      "ap2Name": "Shape 1",
+      "ap1ID": "id-1616",
+      "ap2ID": "id-1609"
+    },
+    {
+      "ap2Name": "remove",
+      "ap1ID": "id-1622",
+      "ap2ID": "id-1628"
     }
   ],
   "unitsKey": "Inches",
