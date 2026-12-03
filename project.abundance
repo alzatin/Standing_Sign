@@ -20,14 +20,14 @@
     },
     {
       "atomType": "Rectangle",
-      "x": 0.2414,
-      "y": 0.5982,
+      "x": 0.2407,
+      "y": 0.6369,
       "uniqueID": "id-1538",
       "ioValues": [
         {
           "name": "x length",
-          "ioValue": 16,
-          "currentEquation": "16"
+          "ioValue": 20,
+          "currentEquation": "20"
         },
         {
           "name": "y length",
@@ -325,6 +325,19 @@
       "resolution": 96,
       "importIndex": 0,
       "partName": "Standing_Sign"
+    },
+    {
+      "atomType": "Color",
+      "x": 0.7381,
+      "y": 0.8661,
+      "uniqueID": "id-1638",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ],
+      "selectedColor": "White"
     }
   ],
   "allConnectors": [
@@ -359,11 +372,6 @@
       "ap2ID": "id-1567"
     },
     {
-      "ap2Name": "number or geometry",
-      "ap1ID": "id-1567",
-      "ap2ID": "id-1535"
-    },
-    {
       "ap2Name": "retain",
       "ap1ID": "id-1567",
       "ap2ID": "id-1628"
@@ -372,6 +380,11 @@
       "ap2Name": "geometry",
       "ap1ID": "id-1567",
       "ap2ID": "id-1632"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-1567",
+      "ap2ID": "id-1638"
     },
     {
       "ap2Name": "geometry",
@@ -397,6 +410,11 @@
       "ap2Name": "remove",
       "ap1ID": "id-1622",
       "ap2ID": "id-1628"
+    },
+    {
+      "ap2Name": "number or geometry",
+      "ap1ID": "id-1638",
+      "ap2ID": "id-1535"
     }
   ],
   "unitsKey": "Inches",
