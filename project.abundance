@@ -140,8 +140,8 @@
     },
     {
       "atomType": "Assembly",
-      "x": 0.8089,
-      "y": 0.7679,
+      "x": 0.7811,
+      "y": 0.5685,
       "uniqueID": "id-1567",
       "ioValues": [
         {
@@ -206,8 +206,8 @@
     },
     {
       "atomType": "Assembly",
-      "x": 0.705,
-      "y": 0.3631,
+      "x": 0.664,
+      "y": 0.3036,
       "uniqueID": "id-1609",
       "ioValues": [
         {
@@ -226,8 +226,8 @@
     },
     {
       "atomType": "Rotate",
-      "x": 0.6323,
-      "y": 0.4881,
+      "x": 0.6005,
+      "y": 0.5119,
       "uniqueID": "id-1616",
       "ioValues": [
         {
@@ -251,8 +251,8 @@
     },
     {
       "atomType": "Move",
-      "x": 0.7844,
-      "y": 0.3393,
+      "x": 0.7599,
+      "y": 0.2649,
       "uniqueID": "id-1622",
       "ioValues": [
         {
@@ -278,8 +278,8 @@
     },
     {
       "atomType": "Difference",
-      "x": 0.879,
-      "y": 0.5238,
+      "x": 0.8578,
+      "y": 0.4851,
       "uniqueID": "id-1628",
       "ioValues": [
         {
@@ -291,6 +291,40 @@
           "ioValue": "__GEOMETRY_INPUT__"
         }
       ]
+    },
+    {
+      "atomType": "Export",
+      "x": 0.8254,
+      "y": 0.8452,
+      "uniqueID": "id-1632",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "File Type",
+          "ioValue": "GLB",
+          "currentEquation": "GLB"
+        },
+        {
+          "name": "Resolution (dpi)",
+          "ioValue": 96
+        },
+        {
+          "name": "STL Tolerance",
+          "ioValue": 0.002
+        },
+        {
+          "name": "Part Name",
+          "ioValue": "Standing_Sign",
+          "currentEquation": "Standing_Sign"
+        }
+      ],
+      "type": "GLB",
+      "resolution": 96,
+      "importIndex": 0,
+      "partName": "Standing_Sign"
     }
   ],
   "allConnectors": [
@@ -333,6 +367,11 @@
       "ap2Name": "retain",
       "ap1ID": "id-1567",
       "ap2ID": "id-1628"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-1567",
+      "ap2ID": "id-1632"
     },
     {
       "ap2Name": "geometry",
