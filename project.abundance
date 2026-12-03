@@ -1,13 +1,206 @@
 {
-    "atomType": "Molecule",
-    "x": 0,
-    "y": 0,
-    "uniqueID": "id-1534",
-    "name": "Standing_Sign",
-    "topLevel": true,
-    "allAtoms": [],
-    "allConnectors": [],
-    "unitsKey": "Inches",
-    "fileTypeVersion": 1,
-    "filetypeVersion": 1
+  "atomType": "Molecule",
+  "x": 0,
+  "y": 0,
+  "uniqueID": "id-1534",
+  "name": "Standing_Sign",
+  "topLevel": true,
+  "allAtoms": [
+    {
+      "atomType": "Output",
+      "x": 0.98,
+      "y": 0.5,
+      "uniqueID": "id-1535",
+      "ioValues": [
+        {
+          "name": "number or geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ]
+    },
+    {
+      "atomType": "Rectangle",
+      "x": 0.2659,
+      "y": 0.4286,
+      "uniqueID": "id-1538",
+      "ioValues": [
+        {
+          "name": "x length",
+          "ioValue": 16,
+          "currentEquation": "16"
+        },
+        {
+          "name": "y length",
+          "ioValue": 8,
+          "currentEquation": "8"
+        }
+      ]
+    },
+    {
+      "atomType": "Extrude",
+      "x": 0.4411,
+      "y": 0.3839,
+      "uniqueID": "id-1542",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "height",
+          "ioValue": 0.375,
+          "currentEquation": "3/8"
+        }
+      ]
+    },
+    {
+      "atomType": "Rectangle",
+      "x": 0.328,
+      "y": 0.7381,
+      "uniqueID": "id-1547",
+      "ioValues": [
+        {
+          "name": "x length",
+          "ioValue": 16,
+          "currentEquation": "16"
+        },
+        {
+          "name": "y length",
+          "ioValue": 60,
+          "currentEquation": "5*12"
+        }
+      ]
+    },
+    {
+      "atomType": "Extrude",
+      "x": 0.4444,
+      "y": 0.7708,
+      "uniqueID": "id-1551",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "height",
+          "ioValue": 0.25,
+          "currentEquation": ".25"
+        }
+      ]
+    },
+    {
+      "atomType": "Rotate",
+      "x": 0.5595,
+      "y": 0.6786,
+      "uniqueID": "id-1555",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "x-axis degrees",
+          "ioValue": 90,
+          "currentEquation": "90"
+        },
+        {
+          "name": "y-axis degrees",
+          "ioValue": 0
+        },
+        {
+          "name": "z-axis degrees",
+          "ioValue": 0
+        }
+      ]
+    },
+    {
+      "atomType": "Move",
+      "x": 0.6224,
+      "y": 0.7738,
+      "uniqueID": "id-1561",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "xDist",
+          "ioValue": 0
+        },
+        {
+          "name": "yDist",
+          "ioValue": 0
+        },
+        {
+          "name": "zDist",
+          "ioValue": 30,
+          "currentEquation": "2.5*12"
+        }
+      ]
+    },
+    {
+      "atomType": "Assembly",
+      "x": 0.7407,
+      "y": 0.4315,
+      "uniqueID": "id-1567",
+      "ioValues": [
+        {
+          "name": "makeDisjoint",
+          "ioValue": true
+        },
+        {
+          "name": "Shape 1",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape2",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "Shape3",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ]
+    }
+  ],
+  "allConnectors": [
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-1538",
+      "ap2ID": "id-1542"
+    },
+    {
+      "ap2Name": "Shape2",
+      "ap1ID": "id-1542",
+      "ap2ID": "id-1567"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-1547",
+      "ap2ID": "id-1551"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-1551",
+      "ap2ID": "id-1555"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-1555",
+      "ap2ID": "id-1561"
+    },
+    {
+      "ap2Name": "Shape 1",
+      "ap1ID": "id-1561",
+      "ap2ID": "id-1567"
+    },
+    {
+      "ap2Name": "number or geometry",
+      "ap1ID": "id-1567",
+      "ap2ID": "id-1535"
+    }
+  ],
+  "unitsKey": "Inches",
+  "fileTypeVersion": 1,
+  "filetypeVersion": 1
 }
