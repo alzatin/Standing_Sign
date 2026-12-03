@@ -38,8 +38,8 @@
     },
     {
       "atomType": "Extrude",
-      "x": 0.4272,
-      "y": 0.6369,
+      "x": 0.4253,
+      "y": 0.6518,
       "uniqueID": "id-1542",
       "ioValues": [
         {
@@ -48,8 +48,8 @@
         },
         {
           "name": "height",
-          "ioValue": 0.375,
-          "currentEquation": "3/8"
+          "ioValue": 0.5,
+          "currentEquation": "1/2"
         }
       ]
     },
