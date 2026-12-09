@@ -26,13 +26,11 @@
       "ioValues": [
         {
           "name": "x length",
-          "ioValue": 20,
-          "currentEquation": "20"
+          "ioValue": 20
         },
         {
           "name": "y length",
-          "ioValue": 8,
-          "currentEquation": "8"
+          "ioValue": 8
         }
       ]
     },
@@ -61,8 +59,7 @@
       "ioValues": [
         {
           "name": "x length",
-          "ioValue": 16,
-          "currentEquation": "16"
+          "ioValue": 16
         },
         {
           "name": "y length",
@@ -83,8 +80,7 @@
         },
         {
           "name": "height",
-          "ioValue": 0.25,
-          "currentEquation": ".25"
+          "ioValue": 0.25
         }
       ]
     },
@@ -100,8 +96,7 @@
         },
         {
           "name": "x-axis degrees",
-          "ioValue": 90,
-          "currentEquation": "90"
+          "ioValue": 90
         },
         {
           "name": "y-axis degrees",
@@ -164,14 +159,13 @@
     },
     {
       "atomType": "Text",
-      "x": 0.4821,
-      "y": 0.2351,
+      "x": 0.2358,
+      "y": 0.3899,
       "uniqueID": "id-1574",
       "ioValues": [
         {
           "name": "Font Size",
-          "ioValue": 2,
-          "currentEquation": "2"
+          "ioValue": 2
         },
         {
           "name": "Text",
@@ -236,8 +230,7 @@
         },
         {
           "name": "x-axis degrees",
-          "ioValue": 90,
-          "currentEquation": "90"
+          "ioValue": 90
         },
         {
           "name": "y-axis degrees",
@@ -261,18 +254,15 @@
         },
         {
           "name": "xDist",
-          "ioValue": -4,
-          "currentEquation": "-4"
+          "ioValue": -4
         },
         {
           "name": "yDist",
-          "ioValue": -0.2,
-          "currentEquation": "-.2"
+          "ioValue": -0.2
         },
         {
           "name": "zDist",
-          "ioValue": 56,
-          "currentEquation": "56"
+          "ioValue": 56
         }
       ]
     },
