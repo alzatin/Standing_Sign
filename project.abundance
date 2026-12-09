@@ -20,8 +20,8 @@
     },
     {
       "atomType": "Rectangle",
-      "x": 0.2407,
-      "y": 0.6369,
+      "x": 0.2176,
+      "y": 0.6905,
       "uniqueID": "id-1538",
       "ioValues": [
         {
@@ -36,8 +36,8 @@
     },
     {
       "atomType": "Extrude",
-      "x": 0.4253,
-      "y": 0.6518,
+      "x": 0.4243,
+      "y": 0.5089,
       "uniqueID": "id-1542",
       "ioValues": [
         {
@@ -159,8 +159,8 @@
     },
     {
       "atomType": "Text",
-      "x": 0.2358,
-      "y": 0.3899,
+      "x": 0.1486,
+      "y": 0.4732,
       "uniqueID": "id-1574",
       "ioValues": [
         {
