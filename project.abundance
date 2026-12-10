@@ -183,8 +183,8 @@
     },
     {
       "atomType": "Extrude",
-      "x": 0.5562,
-      "y": 0.3214,
+      "x": 0.4894,
+      "y": 0.3482,
       "uniqueID": "id-1605",
       "ioValues": [
         {
@@ -220,8 +220,8 @@
     },
     {
       "atomType": "Rotate",
-      "x": 0.6005,
-      "y": 0.5119,
+      "x": 0.6012,
+      "y": 0.256,
       "uniqueID": "id-1616",
       "ioValues": [
         {
